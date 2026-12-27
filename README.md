@@ -1,10 +1,15 @@
-# AlAPI Hub for Windows
+# AlAPI Hub · Android 与 Windows
 
-一个管理多家 AI 中转站的 Windows 桌面客户端。把不同站点的账号、模型、额度和用量放在一起查看，也可以让本机的 AI 客户端通过同一个地址调用已接入的模型。
+在手机或电脑上集中管理 AI 中转站。接入各站自己的 API Key 后，可以查看模型、余额和每日用量，管理签到，并通过本机网关为多个账号配置自动切换。
 
-**Windows x64 · v2.1.2 · 简体中文**　在右侧 Releases 下载　[使用说明](#快速开始)　[源码构建](#从源码构建)
+| 平台 | 在 Releases 下载 | 使用指南 |
+| --- | --- | --- |
+| Android 8.0 及以上 | AlAPI-Hub-2.1.2.apk | [安卓手机版介绍](./AlAPI-Hub-Android-2.1.2.md) |
+| Windows 10 / 11 x64 | AlAPI-Hub-Windows-2.1.2-x64.exe | [Windows 快速开始](#windows-快速开始) |
 
-## 快速开始
+两端独立运行，账号与设置分别保存在各自设备。当前仓库提供 Windows 源码，安卓端提供已签名的安装包。
+
+## Windows 快速开始
 
 1. 从本仓库的 Releases 下载 `AlAPI-Hub-Windows-2.1.2-x64.exe`。使用 Windows 10 或 11 x64、.NET Framework 4.8 和 [Microsoft Edge WebView2 Evergreen Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/)。此版本没有 Windows 代码签名，运行前请核对来源与发布页的 SHA-256。
 2. 双击即可使用。需要桌面快捷方式时，点左下方「安装到本机」，确认后程序会复制到当前用户的应用目录。
